@@ -1,0 +1,8 @@
+{
+  "filename": "SNPlocs.Hsapiens.dbSNP150.GRCh38_0.99.21.tar.gz",
+  "maintainer": "H. Pag\u00e8s <hpages@fredhutch.org>",
+  "package": "SNPlocs.Hsapiens.dbSNP150.GRCh38",
+  "source_ver": "src/contrib/SNPlocs.Hsapiens.dbSNP150.GRCh38_0.99.21.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/SNPlocs.Hsapiens.dbSNP150.GRCh38_0.99.21.tar.gz",
+  "version": "0.99.21"
+}
